@@ -23,7 +23,7 @@ export function HomeSections() {
 
     <section className="category-section">
       <div className="section-topline">
-        <SectionHeading eyebrow="ENCONTRE SEU FOCO" title="O que você quer\nmelhorar hoje?" description="Escolha uma habilidade e encontre exercícios que combinam com o seu momento."/>
+        <SectionHeading eyebrow="ENCONTRE SEU FOCO" title="O que você quer melhorar hoje?" description="Escolha uma habilidade e encontre exercícios que combinam com o seu momento."/>
         <Link href="/exercicios" className="text-link">Ver biblioteca completa <ArrowUpRight size={16}/></Link>
       </div>
       <div className="category-grid photo-category-grid">
@@ -41,7 +41,7 @@ export function HomeSections() {
 
     <section className="featured-section">
       <div className="section-topline">
-        <SectionHeading eyebrow="PARA COMEÇAR" title="Treinos que cabem\nna sua rotina." description="Alguns exercícios para sair do lugar e começar a trabalhar seu jogo."/>
+        <SectionHeading eyebrow="PARA COMEÇAR" title="Treinos que cabem na sua rotina." description="Alguns exercícios para sair do lugar e começar a trabalhar seu jogo."/>
         <Link href="/exercicios" className="text-link">Explorar todos <ArrowUpRight size={16}/></Link>
       </div>
       <div className="training-grid">
