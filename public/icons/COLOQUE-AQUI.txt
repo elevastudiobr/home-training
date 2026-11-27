@@ -1,0 +1,1 @@
+Ícones opcionais da marca. A logo principal fica em public/images/brand/.

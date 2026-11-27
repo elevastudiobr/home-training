@@ -1,0 +1,3 @@
+export type Level = 'Iniciante' | 'Intermediário' | 'Avançado';
+export type ExerciseCategory = 'Velocidade' | 'Agilidade' | 'Força' | 'Resistência' | 'Domínio de bola' | 'Drible' | 'Finalização' | 'Passe' | 'Controle e condução' | 'Coordenação motora';
+export interface Exercise { id: string; slug: string; name: string; category: ExerciseCategory; level: Level; duration: string; exerciseSeconds: number; restSeconds: number; sets: number; equipment: string[]; space: string; description: string; objective: string; instructions: string[]; commonMistakes: string[]; safety: string; image?: string; }
